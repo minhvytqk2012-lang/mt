@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vũng Tàu - Thành phố biển</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: url("vungtau.jpg") no-repeat center center fixed;
+    background-size: cover;
+    color: #164568;
+}
+
+.overlay {
+    background: rgba(225, 245, 255, 0.75);
+    min-height: 100vh;
+}
+
+/* Thanh điều hướng */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background: rgba(255,255,255,0.95);
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: bold;
+    color: #087eaf;
+    font-family: Georgia, serif;
+}
+
+nav {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #087eaf;
+    font-weight: bold;
+    padding: 10px 18px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #087eaf;
+    color: white;
+}
+
+/* Phần giới thiệu */
+.banner {
+    text-align: center;
+    padding: 85px 20px;
+}
+
+.banner h1 {
+    font-size: 65px;
+    color: #075b91;
+    font-family: Georgia, serif;
+    text-shadow: 2px 2px 5px white;
+}
+
+.banner p {
+    font-size: 24px;
+    margin-top: 15px;
+    color: #176b91;
+}
+
+/* Nội dung chính */
+.container {
+    width: 88%;
+    margin: auto;
+}
+
+.box {
+    background: rgba(255,255,255,0.94);
+    padding: 28px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    border-left: 6px solid #1596c4;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+h2 {
+    color: #087eaf;
+    margin-bottom: 18px;
+    font-size: 25px;
+}
+
+p {
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+ul, ol {
+    padding-left: 25px;
+    line-height: 2.2;
+    font-size: 17px;
+}
+
+/* Bảng thông tin */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th {
+    background: #1596c4;
+    color: white;
+    padding: 15px;
+}
+
+td {
+    padding: 13px;
+    text-align: center;
+    border: 1px solid #a8d9ed;
+    background: white;
+}
+
+tr:nth-child(even) td {
+    background: #e8f7fc;
+}
+
+/* Chân trang */
+footer {
+    margin-top: 30px;
+    padding: 25px;
+    text-align: center;
+    background: rgba(255,255,255,0.9);
+    color: #075b91;
+    font-size: 16px;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .banner h1 {
+        font-size: 45px;
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+}
+</style>
+</head>
+
+<body>
+<div class="overlay">
+
+<header>
+    <div class="logo">🌊 VŨNG TÀU</div>
+    <nav>
+        <a href="#gioithieu">Giới thiệu</a>
+        <a href="#diadiem">Tham quan</a>
+        <a href="#amthuc">Ẩm thực</a>
+        <a href="#thongtin">Thông tin</a>
+    </nav>
+</header>
+
+<section class="banner">
+    <h1>THÀNH PHỐ VŨNG TÀU</h1>
+    <p>Nơi biển xanh gặp gỡ những hành trình tuyệt đẹp</p>
+</section>
+
+<main class="container">
+    <section class="box" id="gioithieu">
+        <h2>01. Đôi nét về Vũng Tàu</h2>
+        <p>
+            Vũng Tàu là điểm đến du lịch nổi tiếng của Việt Nam,
+            thu hút du khách bởi những bãi biển thơ mộng,
+            cảnh quan thiên nhiên tuyệt đẹp và không khí mát mẻ.
+            Nơi đây còn có nhiều công trình kiến trúc độc đáo,
+            mang đến những trải nghiệm thú vị cho du khách.
+        </p>
+    </section>
+
+    <section class="box" id="diadiem">
+        <h2>02. Các điểm tham quan hấp dẫn</h2>
+        <ul>
+            <li>Bãi biển Long Hải</li>
+            <li>Đồi Con Heo</li>
+            <li>Hải đăng Vũng Tàu</li>
+            <li>Tượng Chúa Kitô</li>
+            <li>Bến thuyền Marina</li>
+            <li>Hồ Đá Xanh</li>
+        </ul>
+    </section>
+
+    <section class="box" id="amthuc">
+        <h2>03. Khám phá ẩm thực địa phương</h2>
+        <ol>
+            <li>Bánh khọt Vũng Tàu</li>
+            <li>Gỏi cá mai</li>
+            <li>Lẩu cá đuối</li>
+            <li>Ốc và hải sản tươi sống</li>
+            <li>Bánh bông lan trứng muối</li>
+            <li>Yaourt và trứng lòng đào</li>
+        </ol>
+    </section>
+
+    <section class="box" id="thongtin">
+        <h2>04. Thông tin du lịch</h2>
+        <p>
+            Dưới đây là một số hoạt động thú vị mà bạn có thể
+            trải nghiệm khi đến với thành phố biển Vũng Tàu.
+        </p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Hoạt động</th>
+                    <th>Địa điểm</th>
+                    <th>Trải nghiệm</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Tắm biển</td>
+                    <td>Bãi Sau</td>
+                    <td>Thư giãn</td>
+                </tr>
+                <tr>
+                    <td>Ngắm cảnh</td>
+                    <td>Hải đăng</td>
+                    <td>Chụp ảnh</td>
+                </tr>
+                <tr>
+                    <td>Thưởng thức món ăn</td>
+                    <td>Trung tâm thành phố</td>
+                    <td>Ẩm thực</td>
+                </tr>
+                <tr>
+                    <td>Tham quan</td>
+                    <td>Tượng Chúa Kitô</td>
+                    <td>Khám phá</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+</main>
+
+<footer>
+    <p>🌴 VŨNG TÀU - ĐIỂM ĐẾN CỦA NHỮNG TRẢI NGHIỆM TUYỆT VỜI</p>
+    <p>Website giới thiệu du lịch Vũng Tàu</p>
+</footer>
+
+</div>
+</body>
+</html>
